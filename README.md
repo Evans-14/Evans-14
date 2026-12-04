@@ -26,6 +26,9 @@ I'm a firm believer that technical competence comes from curiosity, consistent p
 
 [![Data Fundamentals](assets/data-fundamentals.jpg)](https://www.credly.com/badges/523a604d-5193-4af0-b1a6-e9ce9825c052/public_url)
 
+[![Data Classification](assets/Data-classification.jpg)](https://www.credly.com/badges/523a604d-5193-4af0-b1a6-e9ce9825c052/public_url)
+
+
 ### 🐧 Linux & Systems
 
 [![Boot.dev Learn Linux certificate](https://qvault-webapp-dynamic-assets.storage.googleapis.com/certificates/c48e29b5-caff-426e-8c33-665af523c976.jpeg?v=1793989613)](https://www.boot.dev/certificates/c48e29b5-caff-426e-8c33-665af523c976)
